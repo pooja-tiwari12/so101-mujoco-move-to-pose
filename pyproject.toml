@@ -1,0 +1,16 @@
+[project]
+name = "so101-mujoco-move-to-pose"
+version = "0.1.0"
+description = "SO-101 arm in MuJoCo: load the model, set a starting pose, move to a target pose and back"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mujoco>=3.14.0",
+]
+
+[project.scripts]
+so101-mujoco-move-to-pose = "so101_mujoco_move_to_pose:main"
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
